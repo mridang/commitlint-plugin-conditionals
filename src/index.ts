@@ -25,7 +25,7 @@ export class RuleSet {
   public readonly label: string = 'conditionals';
 }
 
-export class ConditionalRuleSet {
+export abstract class ConditionalRuleSet {
   public readonly rulesCount: number = 0;
 }
 
