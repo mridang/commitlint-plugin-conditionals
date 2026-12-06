@@ -27,9 +27,7 @@ export class RuleSet {
 
 export abstract class ConditionalRuleSet {
   public readonly rulesCount: number = 0;
-  public describe(): string {
-    return 'conditionals';
-  }
+  public abstract describe(): string;
 }
 
 /**
