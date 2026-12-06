@@ -1,5 +1,5 @@
 /**
- * @file Entry point of the commitlint plugin that exports its rules.
+ * @file Entry point of the commitlint plugin, which exports its rules.
  */
 import { ignoreForAuthors } from './rules/ignore-for-authors.js';
 import type { Rule, Plugin } from '@commitlint/types';
