@@ -43,7 +43,7 @@ export enum RuleLevel {
 export interface Outcome<T> {
   valid: boolean;
   value: T;
-  note?: string;
+  note: string;
 }
 
 /**
