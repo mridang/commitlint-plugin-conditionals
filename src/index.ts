@@ -36,7 +36,7 @@ export interface Describable {
 
 export enum RuleLevel {
   Disabled = 0,
-  Error = 2,
+  Error = 4,
   Info = 3,
 }
 
