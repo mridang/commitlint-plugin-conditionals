@@ -30,6 +30,10 @@ export abstract class ConditionalRuleSet {
   public abstract describe(): string;
 }
 
+export interface Describable {
+  describe(): string;
+}
+
 /**
  * The main plugin object for `@mridang/commitlint-plugin-conditionals`.
  * This object is what `commitlint` will load and use. It exports the rules
