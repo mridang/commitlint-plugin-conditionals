@@ -36,7 +36,7 @@ export enum RuleLevel {
   Info = 3,
 }
 
-export interface Outcome<T extends string, U> {
+export interface Verdict<T extends string, U> {
   value: T;
   note: string;
 }
