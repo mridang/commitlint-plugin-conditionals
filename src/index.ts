@@ -34,6 +34,12 @@ export interface Describable {
   describe(): string;
 }
 
+export enum RuleLevel {
+  Disabled = 0,
+  Warning = 1,
+  Error = 2,
+}
+
 /**
  * The main plugin object for `@mridang/commitlint-plugin-conditionals`.
  * This object is what `commitlint` will load and use. It exports the rules
