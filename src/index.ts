@@ -80,5 +80,4 @@ export default plugin;
 
 export type Scope = 'commit' | 'body';
 
-export { type IgnoreForAuthorsRuleOptions } from './rules/ignore-for-authors.js';
 export { type ExternalRuleToEnforce } from './rules/ignore-for-authors.js';
