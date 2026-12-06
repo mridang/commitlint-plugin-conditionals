@@ -74,6 +74,6 @@ export default plugin;
  * plugin's rules, enhancing configuration safety and developer experience.
  */
 
-export type Scope = 'commit' | 'footer' | 'body';
+export type Scope = 'commit' | 'body';
 
 export { type IgnoreForAuthorsRuleOptions } from './rules/ignore-for-authors.js';
