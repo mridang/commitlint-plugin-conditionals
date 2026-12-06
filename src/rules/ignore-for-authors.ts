@@ -52,7 +52,7 @@ export interface IgnoreForAuthorsRuleOptions {
    * found, this main rule will pass.
    */
   rulesToEnforce?: ExternalRuleToEnforce[];
-  scope?: 'commit' | 'footer';
+  scope?: 'commit' | 'footer' | 'body';
 }
 
 /**
