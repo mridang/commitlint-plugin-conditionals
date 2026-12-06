@@ -52,7 +52,6 @@ export interface IgnoreForAuthorsRuleOptions {
    * found, this main rule will pass.
    */
   rulesToEnforce?: ExternalRuleToEnforce[];
-  verbose: boolean;
 }
 
 /**
