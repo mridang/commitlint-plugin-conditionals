@@ -40,6 +40,11 @@ export enum RuleLevel {
   Info = 3,
 }
 
+export interface Outcome<T> {
+  valid: boolean;
+  value: T;
+}
+
 /**
  * The main plugin object for `@mridang/commitlint-plugin-conditionals`.
  * This object is what `commitlint` will load and use. It exports the rules
