@@ -21,6 +21,10 @@ interface PluginDefinition extends Plugin {
   };
 }
 
+export class RuleSet {
+  public readonly label: string = 'conditionals';
+}
+
 /**
  * The main plugin object for `@mridang/commitlint-plugin-conditionals`.
  * This object is what `commitlint` will load and use. It exports the rules
