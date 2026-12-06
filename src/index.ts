@@ -11,6 +11,7 @@ import type { Rule, Plugin } from '@commitlint/types';
  * This structure aligns with the `Plugin` type from `@commitlint/types`.
  */
 interface PluginDefinition extends Plugin {
+  readonly version: string;
   /**
    * An object where keys are rule names (strings) and values are the
    * corresponding rule functions. Each rule function must adhere to the
@@ -58,6 +59,7 @@ export interface Outcome<T extends string, U> {
  * `commitlint.config.js` or `commitlint.config.ts`.
  */
 const plugin: PluginDefinition = {
+  version: '1.3.1',
   rules: {
     'ignore-for-authors': ignoreForAuthors,
   },
