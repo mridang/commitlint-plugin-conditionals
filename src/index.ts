@@ -38,6 +38,7 @@ export enum RuleLevel {
   Disabled = 0,
   Warning = 1,
   Error = 2,
+  Info = 3,
 }
 
 /**
