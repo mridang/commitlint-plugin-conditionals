@@ -43,7 +43,7 @@ export interface IgnoreForAuthorsRuleOptions {
    * If omitted or empty, author pattern checking is skipped and
    * `rulesToEnforce` are always processed.
    */
-  signOffPatternsToIgnore?: readonly string[];
+  signOffPatternsToIgnore?: string[];
 
   /**
    * An array of external rule configurations to apply if the commit does
