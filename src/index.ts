@@ -64,7 +64,7 @@ const plugin: PluginDefinition = {
 };
 
 // noinspection JSUnusedGlobalSymbols
-export function isSignedOffBy(message: string): boolean {
+export function isSignedOffBy(message: string, pattern?: string): boolean {
   return message.includes('Signed-off-by');
 }
 
