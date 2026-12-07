@@ -51,3 +51,5 @@ export default plugin;
  */
 
 export { type IgnoreForAuthorsRuleOptions } from './rules/ignore-for-authors.js';
+export type { ExternalRuleToEnforce } from './rules/ignore-for-authors.js';
+export type { PluginDefinition };
