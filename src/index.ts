@@ -50,6 +50,6 @@ export default plugin;
  * plugin's rules, enhancing configuration safety and developer experience.
  */
 
-export { type IgnoreForAuthorsRuleOptions } from './rules/ignore-for-authors.js';
+export { type IgnoreForAuthorsRuleOptions as IgnoreRuleOptions } from './rules/ignore-for-authors.js';
 export type { ExternalRuleToEnforce } from './rules/ignore-for-authors.js';
 export type { PluginDefinition };
